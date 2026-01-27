@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+title: "Mayo Manifold Machine (M³)"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: "Mayo"
+    given-names: "Mac"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/MacMayo1993/mayo-manifold-machine"
+url: "https://github.com/MacMayo1993/mayo-manifold-machine"
+abstract: >-
+  Mayo Manifold Machine (M³) is a research framework for
+  experimental validation of the k* ≈ 0.721 constant in
+  quantum measurement and information theory. The project
+  provides tools for theoretical analysis, numerical
+  simulation, experimental validation, and data analysis.
+keywords:
+  - quantum measurement
+  - information theory
+  - k-star constant
+  - manifold geometry
+  - physics simulation
+  - scientific computing
+license: MIT
+version: "0.1.0"
+date-released: "2025-01-27"
+identifiers:
+  - type: url
+    value: "https://github.com/MacMayo1993/mayo-manifold-machine"
+    description: "GitHub repository"
+references:
+  - type: article
+    authors:
+      - family-names: "Mayo"
+        given-names: "Mac"
+    title: "On the emergence of k* in quantum measurement bounds"
+    year: 2025
+    notes: "Forthcoming"
