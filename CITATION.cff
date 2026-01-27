@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite our papers."
+authors:
+  - family-names: Mayo
+    given-names: Mac
+    email: macmarlins@gmail.com
+    affiliation: Independent Researcher
+title: "Mayo Manifold Machine: Computing the Universal Constant k*"
+version: 0.1.0
+date-released: 2026-01-27
+url: "https://github.com/macmayo/mayo-manifold-machine"
+repository-code: "https://github.com/macmayo/mayo-manifold-machine"
+keywords:
+  - quantum measurement
+  - information theory
+  - decoherence
+  - Landauer principle
+  - topology
+license: MIT

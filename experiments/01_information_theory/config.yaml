@@ -1,0 +1,20 @@
+# Configuration for information theory validation experiment
+
+# Dataset generation
+n_signals: 100           # Number of signals per type
+signal_length: 1000      # Length of each signal
+n_regimes: 3             # Number of regimes per signal
+noise_std: 0.1           # Gaussian noise standard deviation
+
+# Seam detection
+method: pelt             # Detection method: pelt, binary_segmentation, threshold
+min_segment_length: 10   # Minimum segment length
+penalty: null            # Penalty for seam (null = BIC)
+
+# Analysis
+n_bootstrap: 10000       # Bootstrap samples for CI
+confidence_level: 0.95   # Confidence level
+
+# Output
+save_figures: true
+figure_format: pdf

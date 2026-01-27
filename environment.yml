@@ -1,0 +1,23 @@
+name: mayo-manifold
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python>=3.8
+  - numpy>=1.20.0
+  - scipy>=1.7.0
+  - matplotlib>=3.3.0
+  - pandas>=1.3.0
+  - jupyter>=1.0.0
+  - ipywidgets>=7.6.0
+  - pytest>=6.0
+  - pytest-cov>=2.0
+  - black>=21.0
+  - flake8>=3.9
+  - mypy>=0.910
+  - sphinx>=4.0
+  - sphinx_rtd_theme>=1.0
+  - pip
+  - pip:
+    - ruptures>=1.1.0
+    - nbsphinx>=0.8
