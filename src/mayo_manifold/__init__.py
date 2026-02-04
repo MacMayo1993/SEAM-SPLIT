@@ -1,8 +1,8 @@
 """
-Mayo Manifold Machine (M³)
+Mayo Manifold Machine (M3)
 ==========================
 
-Experimental validation of k* ≈ 0.721 constant in quantum measurement
+Experimental validation of k* = 0.721 constant in quantum measurement
 and information theory.
 
 The Mayo Manifold Machine provides tools for:
@@ -16,21 +16,6 @@ Quick Start
 >>> import mayo_manifold as m3
 >>> print(f"k* = {m3.K_STAR}")
 k* = 0.7212475786063802
-
-Modules
--------
-constants
-    Fundamental constants including K_STAR
-core
-    Core mathematical functions and algorithms
-experiments
-    Experimental protocols and validation methods
-analysis
-    Data analysis and statistical tools
-utils
-    Utility functions and helpers
-visualization
-    Plotting and visualization tools
 """
 
 __version__ = "0.1.0"
@@ -50,6 +35,12 @@ from mayo_manifold.constants import (
     kstar_to_precision,
 )
 
+# Import core functions
+from mayo_manifold.core.symmetric_energy import (
+    compute_symmetric_energy,
+    compute_alpha_plus,
+)
+
 # Define public API
 __all__ = [
     # Version info
@@ -67,4 +58,7 @@ __all__ = [
     # Utility functions
     "verify_kstar_derivation",
     "kstar_to_precision",
+    # Core functions
+    "compute_symmetric_energy",
+    "compute_alpha_plus",
 ]
